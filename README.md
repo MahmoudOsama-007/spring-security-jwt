@@ -21,20 +21,20 @@ This project is a sample RESTful API service built with **Spring Boot** and **Sp
 ### Security Best Practices
 
 - [x] * **Password Hashing**: Passwords are securely stored using **BCrypt** hashing.
-- [] * **Secure JWT Handling**:
+- [ ] * **Secure JWT Handling**:
     * Utilizes a **refresh token** and **access token** pair to enhance security.
     * Implements token expiration and blacklisting/invalidation.
-- [] * **Vulnerability Protection**:
+- [ ] * **Vulnerability Protection**:
     * **SQL Injection**: Prevented by using **JPA/Hibernate** with prepared statements.
     * **XSS**: Inputs are sanitized, and secure response headers are configured.
     * **CSRF Protection**: Enabled where applicable.
-- [] * **Secure Headers**: Configures security headers to mitigate common attacks:
+- [ ] * **Secure Headers**: Configures security headers to mitigate common attacks:
     * `X-Content-Type-Options: nosniff`
     * `X-Frame-Options: DENY`
     * `Content-Security-Policy`
     * `Strict-Transport-Security` (HSTS)
-- [] * **HTTPS Only**: Enforces secure communication via SSL/TLS.
-- [] * **Rate Limiting**: Protects login endpoints against brute-force attacks.
+- [ ] * **HTTPS Only**: Enforces secure communication via SSL/TLS.
+- [ ] * **Rate Limiting**: Protects login endpoints against brute-force attacks.
 - [] * **Data Masking**: Prevents sensitive information (passwords, tokens) from being logged.
 
 ---
@@ -59,5 +59,5 @@ This project is a sample RESTful API service built with **Spring Boot** and **Sp
 * **Security**: **Spring Security**
 * **Database**: **Spring Data JPA** with **PostgreSQL**
 * **JWT**: **jjwt** library for token management
-- [] * **API Docs**: **Swagger/OpenAPI**
-- [] * **Testing**: **JUnit** and **Mockito** 
+- [ ] * **API Docs**: **Swagger/OpenAPI**
+- [ ] * **Testing**: **JUnit** and **Mockito** 
